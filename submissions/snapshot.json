@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T09:24:56Z",
+  "generated_at": "2026-12-16T09:27:24Z",
   "installation_id": "42322050-f33f-41a3-ae38-485ce7410820",
   "integrity_flags": [],
-  "log_head_hash": "a243349ae648aa14eaaa4655707f9e2bb1e7b7090d1907ebf3d0fe5da787a95c",
-  "log_head_seq": 127,
-  "previous_commit": "371cf0447fd3dc5294fd26e0993ba298e600fac3",
-  "previous_snapshot_hash": "b90f545453d2998b7febd7846d7f97d413f487c4297ff8310d6e32fa5fdeefb8",
+  "log_head_hash": "fb369a9b024e83038761234115ab5461c79799196e6902e276ab5206316c3d53",
+  "log_head_seq": 138,
+  "previous_commit": "fcf4281f1dedc3714d33b67e7168bbefa037e7a4",
+  "previous_snapshot_hash": "0a64fab7a9256a228c2f59d9dd35a5bdb8e7d584cd5a9c14490da9a1702a29f7",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "fa361916-7edf-4df0-bcf7-8038d5101691",
+  "snapshot_id": "3e09e446-4693-4a21-bf11-24fac72ff53b",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -417,7 +417,7 @@
           },
           {
             "activity_id": "m4-log-steps",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -426,7 +426,7 @@
           },
           {
             "activity_id": "m4-needs-sorted",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -463,7 +463,10 @@
         ],
         "activities_passed": 8,
         "activities_total": 11,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 7000
+        },
         "module_id": "m4-binary-search"
       },
       {
@@ -681,7 +684,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 298
+    "xp_total": 299
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
