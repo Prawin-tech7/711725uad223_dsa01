@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:46:26Z",
+  "generated_at": "2026-12-16T10:46:37Z",
   "installation_id": "42322050-f33f-41a3-ae38-485ce7410820",
   "integrity_flags": [],
-  "log_head_hash": "7f6d5c552f76aa47efc42727a31487796da289253f1ed35751b5880c46e6aa0c",
-  "log_head_seq": 166,
-  "previous_commit": "f35fe42abd8a5d01f415512bd3c0334adec477d9",
-  "previous_snapshot_hash": "26323cfd8c2aa9464a7f19a34d66353f6c6df067c0e0f29d6665ca97b51e5b2b",
+  "log_head_hash": "ca7c1a73ba52ee26be13d4996ff3c05bfc8eb01611f697ce0f05933dc2c37c65",
+  "log_head_seq": 168,
+  "previous_commit": "22bf9280b1bd0d9132dc648325f76883e31d47f0",
+  "previous_snapshot_hash": "b57e0d14b882e8e2fe20e9f94eefc74b4151a56e5f5bddbce6f816bd2438e042",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "03bd2287-da51-445e-892c-4873e088ca69",
+  "snapshot_id": "a4aeaf9c-ec36-4094-85e1-c144805bb2d0",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -715,24 +715,30 @@
           },
           {
             "activity_id": "m6-which-2",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m6-which-3",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 4,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 391
+    "xp_total": 401
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
